@@ -1,0 +1,10 @@
+2025-11-08T21:09:01.752+01:00  INFO 14356 --- [main] m.e.t.Tp8MonitoringApplicationTests      : Starting Tp8MonitoringApplicationTests using Java 24.0.1 with PID 14356 (started by T490 in C:\Users\T490\IdeaProjects\tp8-monitoring\tp8-monitoring)
+2025-11-08T21:09:01.763+01:00 DEBUG 14356 --- [main] m.e.t.Tp8MonitoringApplicationTests      : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-11-08T21:09:01.767+01:00  INFO 14356 --- [main] m.e.t.Tp8MonitoringApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2025-11-08T21:09:06.271+01:00  INFO 14356 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2025-11-08T21:09:06.485+01:00  INFO 14356 --- [main] m.e.t.Tp8MonitoringApplicationTests      : Started Tp8MonitoringApplicationTests in 5.538 seconds (process running for 10.523)
+2025-11-08T21:10:07.258+01:00  INFO 23608 --- [main] m.e.t.Tp8MonitoringApplicationTests      : Starting Tp8MonitoringApplicationTests using Java 24.0.1 with PID 23608 (started by T490 in C:\Users\T490\IdeaProjects\tp8-monitoring\tp8-monitoring)
+2025-11-08T21:10:07.262+01:00 DEBUG 23608 --- [main] m.e.t.Tp8MonitoringApplicationTests      : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-11-08T21:10:07.262+01:00  INFO 23608 --- [main] m.e.t.Tp8MonitoringApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2025-11-08T21:10:13.853+01:00  INFO 23608 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2025-11-08T21:10:14.181+01:00  INFO 23608 --- [main] m.e.t.Tp8MonitoringApplicationTests      : Started Tp8MonitoringApplicationTests in 7.981 seconds (process running for 11.261)

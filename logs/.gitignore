@@ -1,0 +1,30 @@
+# Build
+target/
+build/
+*.jar
+*.war
+*.ear
+
+# Logs
+logs/
+*.log
+log/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Environnement
+.env
+*.properties
+
+# Docker (optionnel)
+docker-compose.override.yml
